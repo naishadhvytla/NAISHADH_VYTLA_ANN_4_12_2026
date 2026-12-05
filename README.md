@@ -2,14 +2,16 @@
 
 Crop Yield ANN - Naishadh Vytla (2300040035)
 
-Run: keep Agricultural_Intelligence_ANN.csv in the same folder and run all cells.
+Run: upload Agricultural_Intelligence_ANN.csv in the same folder before executing notebook(.ipynb file)
 
 Files:
 
-Untitled92.ipynb file
-experiment_tracker.csv
-yield_reg_model.keras, yield_prod_model.keras
-preprocessing_pipeline.joblib
+- Untitled92.ipynb file
+- experiment_tracker.csv
+- yield_reg_model.keras
+- yield_prod_model.keras
+- preprocessing_pipeline.joblib
+
 Test results:
 
 - Test Regression RMSE: 0.7611
