@@ -12,6 +12,6 @@ yield_reg_model.keras, yield_prod_model.keras
 preprocessing_pipeline.joblib
 Test results:
 
-Test Regression RMSE: 0.7611
-Test Risk F1:         0.5046
-Test Prod Macro F1:   0.6553
+- Test Regression RMSE: 0.7611
+- Test Risk F1:         0.5046
+- Test Prod Macro F1:   0.6553
