@@ -1,0 +1,13 @@
+Configuration,Val_RMSE,Time_sec
+"Baseline (32-16, ReLU, Adam 0.001, Scaled)",0.8427,9.75
+Arch: 8 neurons,0.9119,4.67
+Arch: 64-32-16,0.7867,4.77
+Act: Sigmoid,0.9423,3.89
+Init: Zeros (Dead Symmetry),2.6908,8.09
+Init: He Normal,0.8793,10.41
+Opt: SGD (lr=0.001),1.084,6.93
+LR: Adam (lr=0.1 - High LR),0.8767,5.58
+Scaling: Unscaled Features,1.4123,4.32
+Batch Size: 32,0.8139,12.06
+Reg: L2 (0.01),0.784,8.55
+Reg: Dropout (0.2),0.8885,11.9
